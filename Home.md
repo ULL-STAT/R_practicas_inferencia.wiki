@@ -2,7 +2,7 @@
 
 En esta wiki encontrarás una pequeña ayuda para utilizar el entorno virtualizado de R/Rstudio. 
 
-1. [¿Cómo se prepara el entorno virtualizado que se necesitará durante las prácticas online?](https://github.com/ULL-STAT/R_practicas_inferencia/wiki/Contrase%C3%B1a-de-usuario)
+1. [¿Cómo se prepara el entorno virtualizado que se necesitará durante las prácticas online?](https://github.com/ULL-STAT/R_practicas_inferencia/wiki/Crear-el-entorno-virtual-de-pr%C3%A1cticas)
 
 2. [¿Cuál es la contraseña para entrar en mi entorno de R/Rstudio y cómo puedo cambiarla?](https://github.com/ULL-STAT/R_practicas_inferencia/wiki/Contrase%C3%B1a-de-usuario)
 
