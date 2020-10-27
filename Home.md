@@ -2,7 +2,7 @@
 
 En esta wiki encontrarás una pequeña ayuda para utilizar el entorno virtualizado de R/Rstudio. 
 
-1. [¿Cómo se puede conectrar a la red de la Universidad de La Laguna?] 
+1. [¿Cómo se puede conectrar a la red de la Universidad de La Laguna?](https://github.com/ULL-STAT/R_practicas_inferencia/wiki/1.-Crear-una-conexi%C3%B3n-desde-casa-a-la-red-de-ULL) 
 
 2. [¿Cómo se prepara el entorno virtualizado que se necesitará durante las prácticas online?](https://github.com/ULL-STAT/R_practicas_inferencia/wiki/2.-Crear-el-entorno-virtual-de-pr%C3%A1cticas)
 
